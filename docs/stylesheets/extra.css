@@ -36,14 +36,14 @@
 /* Sidebar navigation for light theme */
 
 /* Ordinary links: deep purple on hover */
-[data-md-color-scheme="default"] .md-nav__link:not(.md-nav__link--active):is(:hover, :focus) {
+[data-md-color-scheme="default"] .md-sidebar--primary .md-nav__link:not(.md-nav__link--active):is(:hover, :focus) {
     background: #5B15FF22 !important;
     color: #5B15FF !important;
     box-shadow: none !important;
 }
 
 /* Current page: magenta on hover */
-[data-md-color-scheme="default"] .md-nav__link--active:is(:hover, :focus) {
+[data-md-color-scheme="default"] .md-sidebar--primary .md-nav__link--active:is(:hover, :focus) {
     background: #D615FF33 !important;
     color: #D615FF !important;
     box-shadow: none !important;
@@ -52,14 +52,14 @@
 /* Sidebar navigation for dark theme */
 
 /* Ordinary links: deep purple on hover */
-[data-md-color-scheme="slate"] .md-nav__link:not(.md-nav__link--active):is(:hover, :focus) {
+[data-md-color-scheme="slate"] .md-sidebar--primary .md-nav__link:not(.md-nav__link--active):is(:hover, :focus) {
     background: #5B15FF22 !important;
     color: #5B15FF !important;
     box-shadow: none !important;
 }
 
 /* Current page: magenta on hover */
-[data-md-color-scheme="slate"] .md-nav__link--active:is(:hover, :focus) {
+[data-md-color-scheme="slate"] .md-sidebar--primary .md-nav__link--active:is(:hover, :focus) {
     background: #D615FF33 !important;
     color: #D615FF !important;
     box-shadow: none !important;
