@@ -5,9 +5,6 @@ site_description = "The official wiki for the Oneiros Minecraft server."
 site_author = "Oneiros Network"
 copyright = "Oneiros Network"
 
-repo_url = "https://github.com/OneirosNetwork/Oneiros-Minecraft-Wiki"
-repo_name = "OneirosNetwork/Oneiros-Minecraft-Wiki"
-
 nav = [
   { "Home" = "index.md" },
   { "Getting Started" = [
