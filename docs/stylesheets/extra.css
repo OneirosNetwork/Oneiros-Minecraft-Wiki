@@ -34,7 +34,7 @@
 }
 
 /* Sidebar hover */
-.md-nav__link:hover {
+.md-nav__link:is(:hover, :focus) {
     background-color: #5B15FF22;
     color: #5B15FF;
 }
