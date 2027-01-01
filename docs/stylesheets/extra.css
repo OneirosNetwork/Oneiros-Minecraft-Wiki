@@ -65,16 +65,36 @@
     box-shadow: none !important;
 }
 
-/* Right sidebar for light theme */
-[data-md-color-scheme="default"] .md-nav--secondary .md-nav__link--active,
-[data-md-color-scheme="default"] .md-nav--secondary .md-nav__link--active * {
-    color: #D615FF !important;
+/* Right sidebar navigation for light theme */
+
+/* Ordinary links: deep purple on hover */
+[data-md-color-scheme="default"] .md-sidebar--secondary .md-nav__link:not(.md-nav__link--active):is(:hover, :focus) {
+    background: #5B15FF22 !important;
+    color: #5B15FF !important;
+    box-shadow: none !important;
 }
 
-/* Right sidebar for dark theme */
-[data-md-color-scheme="slate"] .md-nav--secondary .md-nav__link--active,
-[data-md-color-scheme="slate"] .md-nav--secondary .md-nav__link--active * {
+/* Selected link: magenta */
+[data-md-color-scheme="default"] .md-sidebar--secondary .md-nav__link--active {
+    background: #D615FF33 !important;
     color: #D615FF !important;
+    box-shadow: none !important;
+}
+
+/* Right sidebar navigation for dark theme */
+
+/* Ordinary links: deep purple on hover */
+[data-md-color-scheme="slate"] .md-sidebar--secondary .md-nav__link:not(.md-nav__link--active):is(:hover, :focus) {
+    background: #5B15FF22 !important;
+    color: #5B15FF !important;
+    box-shadow: none !important;
+}
+
+/* Selected link: magenta */
+[data-md-color-scheme="slate"] .md-sidebar--secondary .md-nav__link--active {
+    background: #D615FF33 !important;
+    color: #D615FF !important;
+    box-shadow: none !important;
 }
 
 /* Purple gradient for prominent links and buttons */
