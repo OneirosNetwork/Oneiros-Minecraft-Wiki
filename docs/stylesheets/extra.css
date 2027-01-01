@@ -34,16 +34,22 @@
 }
 
 /* Sidebar navigation for light theme */
-[data-md-color-scheme="default"] .md-nav__link:hover,
-[data-md-color-scheme="default"] .md-nav__link:focus {
+[data-md-color-scheme="default"] .md-nav__link:is(:hover, :focus) {
     background-color: #5B15FF22;
     color: #5B15FF !important;
 }
 
+[data-md-color-scheme="default"] .md-nav__item .md-nav__link--active {
+    color: #5B15FF !important;
+}
+
 /* Sidebar navigation for dark theme */
-[data-md-color-scheme="slate"] .md-nav__link:hover,
-[data-md-color-scheme="slate"] .md-nav__link:focus {
+[data-md-color-scheme="slate"] .md-nav__link:is(:hover, :focus) {
     background-color: #D615FF33;
+    color: #D615FF !important;
+}
+
+[data-md-color-scheme="slate"] .md-nav__item .md-nav__link--active {
     color: #D615FF !important;
 }
 
