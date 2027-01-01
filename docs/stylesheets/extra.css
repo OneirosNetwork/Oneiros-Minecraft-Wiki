@@ -33,6 +33,12 @@
   --md-accent-fg-color--transparent: #D615FF22;
 }
 
+/* Sidebar hover */
+.md-nav__link:hover {
+    background-color: #5B15FF22;
+    color: #5B15FF;
+}
+
 /* Purple gradient for prominent links and buttons */
 .md-button--primary {
   background: linear-gradient(
