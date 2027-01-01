@@ -34,23 +34,35 @@
 }
 
 /* Sidebar navigation for light theme */
-[data-md-color-scheme="default"] .md-nav__link:is(:hover, :focus) {
-    background-color: #5B15FF22;
+
+/* Ordinary links: deep purple on hover */
+[data-md-color-scheme="default"] .md-nav__link:not(.md-nav__link--active):is(:hover, :focus) {
+    background: #5B15FF22 !important;
     color: #5B15FF !important;
+    box-shadow: none !important;
 }
 
-[data-md-color-scheme="default"] .md-nav__item .md-nav__link--active {
+/* Current page: magenta on hover */
+[data-md-color-scheme="default"] .md-nav__link--active:is(:hover, :focus) {
+    background: #D615FF33 !important;
     color: #D615FF !important;
+    box-shadow: none !important;
 }
 
 /* Sidebar navigation for dark theme */
-[data-md-color-scheme="slate"] .md-nav__link:is(:hover, :focus) {
-    background-color: #5B15FF22;
+
+/* Ordinary links: deep purple on hover */
+[data-md-color-scheme="slate"] .md-nav__link:not(.md-nav__link--active):is(:hover, :focus) {
+    background: #5B15FF22 !important;
     color: #5B15FF !important;
+    box-shadow: none !important;
 }
 
-[data-md-color-scheme="slate"] .md-nav__item .md-nav__link--active {
+/* Current page: magenta on hover */
+[data-md-color-scheme="slate"] .md-nav__link--active:is(:hover, :focus) {
+    background: #D615FF33 !important;
     color: #D615FF !important;
+    box-shadow: none !important;
 }
 
 /* Purple gradient for prominent links and buttons */
