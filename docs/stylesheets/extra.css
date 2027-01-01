@@ -40,7 +40,7 @@
 }
 
 [data-md-color-scheme="default"] .md-nav__item .md-nav__link--active {
-    color: #5B15FF !important;
+    color: #D615FF !important;
 }
 
 /* Sidebar navigation for dark theme */
@@ -50,7 +50,7 @@
 }
 
 [data-md-color-scheme="slate"] .md-nav__item .md-nav__link--active {
-    color: #5B15FF !important;
+    color: #D615FF !important;
 }
 
 /* Purple gradient for prominent links and buttons */
