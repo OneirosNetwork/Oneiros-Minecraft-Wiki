@@ -1,0 +1,50 @@
+
+/* Oneiros Minecraft – Brand colors */
+
+:root {
+  --oneiros-magenta: #D615FF;
+  --oneiros-purple: #5B15FF;
+  --oneiros-gold: #E3B800;
+}
+
+/* Light theme */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #5B15FF;
+  --md-primary-fg-color--light: #A66BFF;
+  --md-primary-fg-color--dark: #3B0AA8;
+
+  --md-accent-fg-color: #D615FF;
+}
+
+/* Dark theme */
+[data-md-color-scheme="slate"] {
+  --md-hue: 257;
+
+  --md-primary-fg-color: #5B15FF;
+  --md-primary-fg-color--light: #A66BFF;
+  --md-primary-fg-color--dark: #3B0AA8;
+
+  --md-accent-fg-color: #D615FF;
+  --md-accent-fg-color--transparent: #D615FF22;
+}
+
+/* Purple gradient for prominent links and buttons */
+.md-button--primary {
+  background: linear-gradient(
+    110deg,
+    var(--oneiros-magenta),
+    var(--oneiros-purple)
+  );
+  border: none;
+}
+
+/* Gold highlights */
+.oneiros-gold {
+  color: var(--oneiros-gold);
+}
+
+/* Slightly soften content corners */
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: 8px;
+}
