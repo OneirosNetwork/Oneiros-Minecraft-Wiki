@@ -65,6 +65,16 @@
     box-shadow: none !important;
 }
 
+/* Right sidebar for light theme */
+[data-md-color-scheme="default"] .md-sidebar--secondary .md-nav__link--active {
+    color: #D615FF !important;
+}
+
+/* Right sidebar for dark theme */
+[data-md-color-scheme="slate"] .md-sidebar--secondary .md-nav__link--active {
+    color: #D615FF !important;
+}
+
 /* Purple gradient for prominent links and buttons */
 .md-button--primary {
   background: linear-gradient(
