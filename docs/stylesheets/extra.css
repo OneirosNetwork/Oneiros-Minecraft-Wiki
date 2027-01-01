@@ -7,8 +7,8 @@
 
 /* Light theme */
 [data-md-color-scheme="default"] {
-  --md-default-bg-color: #F2E5FF;
-  --md-default-bg-color--light: #F2E5FF;
+  --md-default-bg-color: #F1E5FF;
+  --md-default-bg-color--light: #F1E5FF;
   
   --md-primary-fg-color: #5B15FF;
   --md-primary-fg-color--light: #A66BFF;
